@@ -1,0 +1,6 @@
+Rent,15000
+Food,6000
+Travel,3000
+Shopping,4000
+Internet,1000
+Entertainment,2000
